@@ -1,0 +1,40 @@
+# Python Backend Developer Intern
+
+**Company:** TechNova Solutions  
+**Location:** Remote  
+**Experience:** Fresher / 0–1 year  
+**Duration:** 3–6 months
+
+### Job Overview
+We are looking for a motivated Python Backend Developer Intern to join our engineering team. The candidate will work on developing scalable backend applications, building REST APIs, managing databases, and integrating AI-powered services.
+
+### Responsibilities
+- Develop and maintain backend applications using Python.
+- Build REST APIs using FastAPI or Flask.
+- Work with SQL and NoSQL databases.
+- Integrate third-party APIs and AI/LLM services.
+- Write clean, reusable, and maintainable code.
+- Debug applications and resolve technical issues.
+- Collaborate with frontend developers and other team members.
+- Use Git and GitHub for version control.
+
+### Required Skills
+- Strong knowledge of Python programming.
+- Understanding of Data Structures and Algorithms.
+- Knowledge of Object-Oriented Programming.
+- Familiarity with REST APIs and HTTP methods.
+- Basic knowledge of SQL and MongoDB.
+- Understanding of Git and GitHub.
+- Knowledge of FastAPI or Flask is preferred.
+
+### Preferred Skills
+- Experience with Generative AI and LLM APIs.
+- Familiarity with LangChain.
+- Knowledge of Docker and cloud platforms.
+- Understanding of authentication and authorization.
+
+### Qualifications
+- Pursuing or recently completed a Bachelor's degree in Computer Science, IT, or a related field.
+- Strong problem-solving and analytical skills.
+- Ability to learn new technologies quickly.
+- Good communication and teamwork skills.

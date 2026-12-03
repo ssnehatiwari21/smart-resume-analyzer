@@ -1,0 +1,48 @@
+Evaluate the candidate's resume against the given job description.
+
+JOB DESCRIPTION:
+{job.model_dump_json(indent=2)}
+
+CANDIDATE RESUME:
+{resume.model_dump_json(indent=2)}
+
+Return a JSON object matching the following schema:
+{schema}
+
+Evaluate the candidate based on these aspects:
+
+1. Candidate Name:
+   Extract the candidate's name from the resume.
+
+2. Match Score:
+   Provide an overall compatibility score between 0 and 100.
+
+3. Matched Skills:
+   List the required and preferred skills that the candidate possesses.
+
+4. Missing Important Skills:
+   Identify important skills required by the job description that are not mentioned in the resume.
+
+5. Experience Requirement:
+   Determine whether the candidate meets the minimum experience requirement.
+   Return:
+   - "Met" if the candidate satisfies the requirement.
+   - "Not Met" if the candidate does not satisfy it.
+   - "Not Specified" if the job description does not mention minimum experience.
+   - "Cannot Determine" if the resume does not provide enough information.
+
+6. Education Requirement:
+   Determine whether the candidate meets the educational requirements.
+   Return "Met", "Not Met", or "Cannot Determine".
+
+7. Evaluation Details:
+   Provide concise reasons supporting the match score.
+
+IMPORTANT:
+- Do not invent candidate information.
+- Consider only information explicitly available in the resume.
+- Do not assume a skill based on another related skill.
+- Do not penalize freshers when the job description accepts freshers.
+- Do not confuse preferred skills with mandatory skills.
+- Do not treat missing information as proof that the candidate lacks a qualification.
+- Return only valid JSON matching the provided schema.
